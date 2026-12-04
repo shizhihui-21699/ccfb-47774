@@ -1,0 +1,28 @@
+{
+  "tournament": {
+    "name": "示例挑战赛 (16签位)"
+  },
+  "config": {
+    "bracketSize": 16,
+    "seedCount": 4,
+    "policy": "strict-r1",
+    "maxAttempts": 16,
+    "nodeBudget": 8000,
+    "seed": 20261205,
+    "targetEarlyRounds": null
+  },
+  "players": [
+    { "id": "P001", "name": "Luc Moreau",   "country": "FRA", "ranking": 1,  "entryType": "direct" },
+    { "id": "P002", "name": "Hugo Laurent", "country": "FRA", "ranking": 2,  "entryType": "direct" },
+    { "id": "P003", "name": "Theo Mercier", "country": "FRA", "ranking": 3,  "entryType": "direct" },
+    { "id": "P004", "name": "Nina Roussel", "country": "FRA", "ranking": 4,  "entryType": "direct" },
+    { "id": "P005", "name": "Carlos Vega",  "country": "ESP", "ranking": 5,  "entryType": "direct" },
+    { "id": "P006", "name": "Diego Marin",  "country": "ESP", "ranking": 6,  "entryType": "direct" },
+    { "id": "P007", "name": "Marco Conti",  "country": "ITA", "ranking": 7,  "entryType": "direct" },
+    { "id": "P008", "name": "Luca Ferri",   "country": "ITA", "ranking": 8,  "entryType": "direct" },
+    { "id": "P009", "name": "Jonas Weber",  "country": "GER", "ranking": 9,  "entryType": "direct" },
+    { "id": "P010", "name": "Lena Fischer", "country": "GER", "ranking": 10, "entryType": "direct" },
+    { "id": "P011", "name": "Ren Tanaka",   "country": "JPN", "ranking": null, "entryType": "qualifier" },
+    { "id": "P012", "name": "Minjun Park",  "country": "KOR", "ranking": 210, "entryType": "qualifier" }
+  ]
+}

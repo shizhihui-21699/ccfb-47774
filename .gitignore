@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# Project additions
+vendor/
+composer.lock
+.phpunit.result.cache
+/tmp/

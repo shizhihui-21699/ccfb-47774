@@ -1,0 +1,17 @@
+{
+    "name": "tennis-association/draw-service",
+    "description": "Tennis tournament bracket draw service: seeded tier placement, country separation with backtracking, bye allocation and separate qualifier/lucky-loser draws.",
+    "type": "library",
+    "require": {
+        "php": ">=8.1"
+    },
+    "autoload": {
+        "psr-4": {
+            "TennisDraw\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php",
+        "demo": "php bin/draw.php"
+    }
+}
