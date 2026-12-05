@@ -1,0 +1,22 @@
+{
+    "name": "tennis-association/draw-service",
+    "description": "网球赛事签表抽签服务：排名定种、档位种子抽签、轮空、同国分离、资格赛/幸运落败者分抽、回溯重抽与审计复现",
+    "type": "library",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "TennisDraw\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "php tests/run.php",
+        "demo": "php bin/draw.php demo",
+        "http": "php -S 127.0.0.1:8791 -t public public/index.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

@@ -16,3 +16,9 @@ node_modules/
 __pycache__/
 .venv/
 venv/
+
+# PHP / 本服务运行产物
+/vendor/
+/var/
+.phpunit.result.cache
+composer.lock

@@ -1,0 +1,18 @@
+{
+  "eventId": "evt-session-smoke",
+  "eventName": "会话抽签冒烟赛",
+  "config": { "drawSize": 16, "seedCount": 4, "targetProtectionDepth": 1, "optimize": false },
+  "seed": "9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e9e",
+  "players": [
+    {"id": "p001", "name": "林浩", "country": "CHN", "ranking": 1, "role": "direct"},
+    {"id": "p002", "name": "门德斯", "country": "ESP", "ranking": 2, "role": "direct"},
+    {"id": "p003", "name": "史密斯", "country": "USA", "ranking": 3, "role": "direct"},
+    {"id": "p004", "name": "杜瓦", "country": "FRA", "ranking": 4, "role": "direct"},
+    {"id": "p005", "name": "马丁内斯", "country": "ARG", "ranking": 5, "role": "direct"},
+    {"id": "p006", "name": "布朗", "country": "GBR", "ranking": 6, "role": "direct"},
+    {"id": "p007", "name": "威尔逊", "country": "USA", "ranking": 7, "role": "qualifier"},
+    {"id": "p008", "name": "克拉克", "country": "USA", "ranking": 8, "role": "qualifier"},
+    {"id": "p009", "name": "费尔南德斯", "country": "ARG", "ranking": 9, "role": "lucky_loser"},
+    {"id": "p010", "name": "高桥凉", "country": "JPN", "ranking": 10, "role": "lucky_loser"}
+  ]
+}

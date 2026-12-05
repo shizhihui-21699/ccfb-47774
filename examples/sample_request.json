@@ -1,0 +1,47 @@
+{
+  "eventId": "evt-2026-city-open",
+  "eventName": "2026 城市网球公开赛（测试）",
+  "config": {
+    "drawSize": 32,
+    "seedCount": 8,
+    "targetProtectionDepth": 1,
+    "optimize": true,
+    "optimizerPasses": 12,
+    "optimizerRestarts": 3
+  },
+  "players": [
+    {"id": "p01", "name": "林浩", "country": "CHN", "ranking": 1, "role": "direct"},
+    {"id": "p02", "name": "卡洛斯·门德斯", "country": "ESP", "ranking": 2, "role": "direct"},
+    {"id": "p03", "name": "约翰·史密斯", "country": "USA", "ranking": 3, "role": "direct"},
+    {"id": "p04", "name": "皮埃尔·杜瓦", "country": "FRA", "ranking": 4, "role": "direct"},
+    {"id": "p05", "name": "迭戈·马丁内斯", "country": "ARG", "ranking": 5, "role": "direct"},
+    {"id": "p06", "name": "奥利弗·布朗", "country": "GBR", "ranking": 6, "role": "direct"},
+    {"id": "p07", "name": "佐藤健太", "country": "JPN", "ranking": 7, "role": "direct"},
+    {"id": "p08", "name": "陈默", "country": "CHN", "ranking": 8, "role": "direct"},
+    {"id": "p09", "name": "马尔科·罗西", "country": "ITA", "ranking": 9, "role": "direct"},
+    {"id": "p10", "name": "哈维·洛佩斯", "country": "ESP", "ranking": 10, "role": "direct"},
+    {"id": "p11", "name": "卢卡斯·韦伯", "country": "GER", "ranking": 11, "role": "direct"},
+    {"id": "p12", "name": "迈克尔·约翰逊", "country": "USA", "ranking": 12, "role": "direct"},
+    {"id": "p13", "name": "王梓睿", "country": "CHN", "ranking": 13, "role": "direct"},
+    {"id": "p14", "name": "安托万·勒鲁", "country": "FRA", "ranking": 14, "role": "direct"},
+    {"id": "p15", "name": "赵一鸣", "country": "CHN", "ranking": 15, "role": "direct"},
+    {"id": "p16", "name": "蒂亚戈·席尔瓦", "country": "ARG", "ranking": 16, "role": "direct"},
+    {"id": "p17", "name": "法比奥·孔蒂", "country": "ITA", "ranking": 17, "role": "qualifier"},
+    {"id": "p18", "name": "巴勃罗·加西亚", "country": "ESP", "ranking": 18, "role": "direct"},
+    {"id": "p19", "name": "大卫·威尔逊", "country": "USA", "ranking": 19, "role": "qualifier"},
+    {"id": "p20", "name": "李泽宇", "country": "CHN", "ranking": 20, "role": "qualifier"},
+    {"id": "p21", "name": "利亚姆·泰勒", "country": "GBR", "ranking": 21, "role": "direct"},
+    {"id": "p22", "name": "雨果·马丁", "country": "FRA", "ranking": 22, "role": "direct"},
+    {"id": "p23", "name": "马蒂亚斯·费尔南德斯", "country": "ARG", "ranking": 23, "role": "lucky_loser"},
+    {"id": "p24", "name": "黄启铭", "country": "CHN", "ranking": 24, "role": "qualifier"},
+    {"id": "p25", "name": "塞尔吉奥·鲁伊斯", "country": "ESP", "ranking": 25, "role": "lucky_loser"},
+    {"id": "p26", "name": "丹尼尔·克拉克", "country": "USA", "ranking": 26, "role": "qualifier"},
+    {"id": "p27", "name": "高桥凉", "country": "JPN", "ranking": 27, "role": "lucky_loser"},
+    {"id": "p28", "name": "周雨桐", "country": "CHN", "ranking": 28, "role": "qualifier"}
+  ],
+  "luckyLoserPool": [
+    {"id": "l01", "name": "木村拓也", "country": "JPN", "ranking": 29, "role": "lucky_loser"},
+    {"id": "l02", "name": "约纳斯·穆勒", "country": "GER", "ranking": 30, "role": "lucky_loser"},
+    {"id": "l03", "name": "罗德里戈·阿尔维斯", "country": "BRA", "ranking": 31, "role": "lucky_loser"}
+  ]
+}
